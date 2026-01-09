@@ -4,3 +4,10 @@ git commit -m "Eerste versie vestigingsbezoek PWA"
 git branch -M main
 git remote add origin https://github.com/basje61/vestigingsbezoek-pwa.git
 git push -u origin main
+ls
+package.json
+src/
+vite.config.js
+git add -A
+git commit -m "Add missing project files"
+git push
